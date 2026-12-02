@@ -132,4 +132,4 @@ Wallpapers for CachyOS
 ![abstractwave](https://github.com/CachyOS/cachyos-wallpapers/blob/develop/usr/share/wallpapers/cachyos-wallpapers/wave2.png)
 
 #### Wave2 OLED
-![abstractwave](https://github.com/cat67315/add-wave2-oled-wallpaper/blob/develop/usr/share/wallpapers/cachyos-wallpapers/wave2-OLED.png)
+![abstractwave](https://github.com/CachyOS/cachyos-wallpapers/blob/develop/usr/share/wallpapers/cachyos-wallpapers/wave2-OLED.png)
