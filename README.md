@@ -92,6 +92,12 @@ Wallpapers for CachyOS
 #### Liquid
 ![liquid](https://github.com/CachyOS/cachyos-wallpapers/blob/develop/usr/share/wallpapers/cachyos-wallpapers/Liquid.png)
 
+#### MatrixHybridOLED 16:9
+![matrixhybridoled169](https://github.com/CachyOS/cachyos-wallpapers/blob/develop/usr/share/wallpapers/cachyos-wallpapers/MatrixHybridOLED_16x9.png)
+
+#### MatrixHybridOLED 21:9
+![matrixhybridoled219](https://github.com/CachyOS/cachyos-wallpapers/blob/develop/usr/share/wallpapers/cachyos-wallpapers/MatrixHybridOLED_21x9.png)
+
 #### Metal
 ![metal](https://github.com/CachyOS/cachyos-wallpapers/blob/develop/usr/share/wallpapers/cachyos-wallpapers/Metal.png)
 
